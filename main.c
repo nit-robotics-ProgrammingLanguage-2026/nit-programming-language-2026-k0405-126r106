@@ -10,8 +10,8 @@ int main(void) {
      */
     double a,x;
     scanf("%lf",&x);
-    a=(x/(4*3.141592))*360;
-    printf("%g",a);
+    a=(x/(4.0*3.141592))*360.0;
+    printf("%lf",a);
 
      
     return 0;
